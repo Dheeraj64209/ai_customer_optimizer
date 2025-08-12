@@ -1,0 +1,11 @@
+apache-airflow
+pyspark
+pandas
+sqlalchemy
+psycopg2-binary
+scikit-learn
+xgboost
+dash
+streamlit
+plotly
+joblib

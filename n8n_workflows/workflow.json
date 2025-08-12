@@ -1,0 +1,24 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "url": "https://crm.example.com/api/customers",
+        "method": "GET"
+      },
+      "name": "Get CRM Customers",
+      "type": "httpRequest",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://support.example.com/api/tickets",
+        "method": "GET"
+      },
+      "name": "Get Support Tickets",
+      "type": "httpRequest",
+      "typeVersion": 1,
+      "position": [450, 300]
+    }
+  ]
+}
